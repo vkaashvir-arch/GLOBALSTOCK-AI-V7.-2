@@ -1,0 +1,1 @@
+# GLOBALSTOCK-AI-V7.-2
