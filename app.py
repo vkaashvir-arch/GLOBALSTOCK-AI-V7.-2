@@ -1,10 +1,8 @@
 
-
 import streamlit as st
 import yfinance as yf
 import pandas as pd
 
-from globalstock_ai_v7_adapter import PredictionAdapter
 
 st.set_page_config(
     page_title="GLOBALSTOCK AI V7",
@@ -12,10 +10,9 @@ st.set_page_config(
     layout="wide"
 )
 
-adapter = PredictionAdapter()
 
 st.title("GLOBALSTOCK AI V7")
-st.caption("AI-powered stock research and market analysis dashboard")
+st.caption("Stock market research and historical market analysis dashboard")
 
 st.info(
     "Educational research application. "
